@@ -18,7 +18,7 @@ Dentro del clúster Kubernetes se organizan distintos microservicios distribuido
 
 Este diseño inicial proporciona una buena base de seguridad externa, pero expone oportunidades de mejora en la comunicación interna y en la gestión de material sensible (claves, tokens, certificados).
 
-![Arquitectura Base - OmniOne OpenDID](diagramas\omnione_opendid_-_arquitectura_base.png)
+![Arquitectura Base - OmniOne OpenDID](diagramas/omnione_opendid_-_arquitectura_base.png)
 
 ---
 
@@ -45,7 +45,7 @@ Estos cambios aplican el principio de mínimo privilegio y aseguran un entorno d
 
 ## Arquitectura Recomendada
 
-![Arquitectura Recomendada - OmniOne OpenDID](diagramas\omnione_opendid_-_arquitectura_recomendada.png)
+![Arquitectura Recomendada - OmniOne OpenDID](diagramas/omnione_opendid_-_arquitectura_recomendada.png)
 
 La estructura base se mantiene, pero se incorpora el Service Mesh, Secrets Manager, KMS y la relación específica del Issuer con estos servicios de seguridad.
 
